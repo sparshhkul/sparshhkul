@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/welcome-motion-v5.svg" width="100%" alt="Welcome to Sparsh Kulshrestha's GitHub — Python, data analytics and applied machine learning" />
+  <img src="assets/welcome-data-vortex-v7.svg" width="100%" alt="Welcome to Sparsh Kulshrestha's GitHub — Python, data analytics and applied machine learning" />
 </p>
 
 <p align="center">
