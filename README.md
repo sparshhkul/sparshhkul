@@ -103,9 +103,9 @@ Ten visualizations exploring shipping performance, regional trends, sales and nu
 
 ## GitHub activity
 
-[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sparshhkul&bg_color=ffffff&color=334155&line=0f766e&point=1d4ed8&hide_border=true&area=false&custom_title=Contribution%20Activity)](https://github.com/sparshhkul#contribution-activity)
+My public projects, commits and recent activity are available on GitHub's native contribution chart below.
 
-[Explore my GitHub contributions](https://github.com/sparshhkul#contribution-activity)
+[Explore my live GitHub contributions](https://github.com/sparshhkul#contributions) · [Browse my repositories](https://github.com/sparshhkul?tab=repositories)
 
 </div>
 
