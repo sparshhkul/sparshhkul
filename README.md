@@ -1,29 +1,39 @@
 <div align="center">
 
-![Sparsh Kulshrestha — Data, Python and Applied ML](assets/profile-banner-white-v3.svg)
+<img src="assets/welcome-editorial-v4.svg" width="100%" alt="Welcome to Sparsh Kulshrestha's GitHub — Python, Data Analytics and Applied ML" />
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sparsh-kulshrestha-95555124a)
-[![Projects](https://img.shields.io/badge/Explore_my_projects-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sparshhkul?tab=repositories)
+<br/>
 
-**Turning questions into analysis, analysis into insights, and insights into practical solutions.**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sparsh-kulshrestha-95555124a)
+[![Repositories](https://img.shields.io/badge/Repositories-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sparshhkul?tab=repositories)
 
 </div>
 
+---
+
+<div align="center">
+
 ## About me
 
-I am an MCA student with a BCA foundation and a growing focus on applied data analytics and machine learning. My work spans logistics analytics, predictive modeling, data visualization, and cybersecurity-oriented AI prototypes.
+I'm **Sparsh Kulshrestha**, an MCA student with a BCA foundation, exploring the intersection of data, machine learning and practical problem-solving.
 
-- **Focus:** Python, analytical problem-solving, machine learning foundations and reproducible workflows.
-- **Experience:** Hands-on logistics projects through a data analytics internship, from data preparation to predictive modeling.
-- **Currently building:** Stronger SQL, statistical reasoning and model evaluation skills.
-- **Open to:** Internships and entry-level opportunities in data analytics, applied AI/ML and research & development.
+My projects involve logistics analytics, shipping-duration prediction, data visualization and cybersecurity-oriented AI. I enjoy breaking down complex problems, exploring the evidence and turning my findings into something useful.
 
-## Work that speaks in numbers
+**Currently developing:** SQL · Statistical reasoning · Model evaluation
 
-| **180,519** | **57.29%** | **~25%** |
-|:---:|:---:|:---:|
-| Logistics records analyzed | Late-delivery rate among non-cancelled records | Lower observed RMSE vs. median baseline |
-| [Data analysis](https://github.com/sparshhkul/Logistics_Analysis) | [Explore the KPIs](https://github.com/sparshhkul/Logistics_Analysis/blob/main/charts/kpi_summary.csv) | [Model evaluation](https://github.com/sparshhkul/Logistics_data_Predictive_Optimization/blob/main/reports/model_comparison.csv) |
+**Open to:** Data analytics, AI/ML and R&D internships and entry-level opportunities.
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="assets/technical-toolkit-v4.svg" width="100%" alt="Technical toolkit: Python, SQL, Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Excel, Flask, HTML, CSS, Git, GitHub and Jupyter" />
+
+</div>
+
+---
 
 ## Featured projects
 
@@ -78,37 +88,32 @@ Ten visualizations exploring shipping performance, regional trends, sales and nu
 </tr>
 </table>
 
-## Technical toolkit
+---
 
-**Programming & data**
+## Work that speaks in numbers
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Machine learning & visualization**
-
-![scikit-learn](https://img.shields.io/badge/scikit-learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-2563EB?style=for-the-badge&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-0E7490?style=for-the-badge&logo=python&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Applications & workflow**
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## How I approach a problem
-
-```mermaid
-flowchart LR
-    A[Define the question] --> B[Prepare data]
-    B --> C[Explore patterns]
-    C --> D[Build and validate]
-    D --> E[Communicate findings]
-```
-
-I value clear documentation, honest evaluation and results that can be understood and reproduced. I'm continuing to learn through projects that combine research, data and real-world problems.
+| **180,519** | **57.29%** | **~25%** |
+|:---:|:---:|:---:|
+| Logistics records analyzed | Late-delivery rate among non-cancelled records | Lower observed RMSE vs. median baseline |
+| [Data analysis](https://github.com/sparshhkul/Logistics_Analysis) | [Explore the KPIs](https://github.com/sparshhkul/Logistics_Analysis/blob/main/charts/kpi_summary.csv) | [Model evaluation](https://github.com/sparshhkul/Logistics_data_Predictive_Optimization/blob/main/reports/model_comparison.csv) |
 
 ---
 
 <div align="center">
 
-**Interested in meaningful data and AI projects? Let's connect.**
+## GitHub activity
+
+[![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sparshhkul&bg_color=ffffff&color=334155&line=0f766e&point=1d4ed8&hide_border=true&area=false&custom_title=Contribution%20Activity)](https://github.com/sparshhkul#contribution-activity)
+
+[Explore my GitHub contributions](https://github.com/sparshhkul#contribution-activity)
+
+</div>
+
+---
+
+<div align="center">
+
+**Learn deeply. Build deliberately. Share openly.**
 
 [LinkedIn](https://www.linkedin.com/in/sparsh-kulshrestha-95555124a) · [GitHub repositories](https://github.com/sparshhkul?tab=repositories)
 
