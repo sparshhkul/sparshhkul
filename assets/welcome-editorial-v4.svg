@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Hello, I'm Sparsh Kulshrestha. Python, analytics and applied machine learning.">
+<title>Hello, I'm Sparsh Kulshrestha</title>
+<rect x="1" y="1" width="1198" height="338" rx="10" fill="#fff" stroke="#DDE3EA" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="5" rx="2.5" fill="#0E7490"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<text x="600" y="58" font-size="16" letter-spacing="4" font-weight="700" fill="#0E7490">HELLO, WELCOME TO MY GITHUB</text>
+<text x="600" y="133" font-size="62" font-weight="700" letter-spacing="-1.5" fill="#182B49">Sparsh <tspan fill="#0F766E">Kulshrestha</tspan></text>
+<text x="600" y="185" font-size="25" font-weight="600" fill="#334155"><tspan fill="#1D4ED8">Python</tspan>  ·  <tspan fill="#0F766E">Data Analytics</tspan>  ·  <tspan fill="#7E22CE">Applied ML</tspan></text>
+<text x="600" y="225" font-size="20" fill="#526477">Curious by nature. Analytical by practice.</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="325" y="256" width="160" height="44" rx="8" fill="#EFF6FF"/>
+<rect x="520" y="256" width="160" height="44" rx="8" fill="#ECFDF5"/>
+<rect x="715" y="256" width="160" height="44" rx="8" fill="#F5F3FF"/>
+<path d="M485 278H520M680 278H715" stroke="#94A3B8" stroke-width="2"/>
+<circle cx="485" cy="278" r="4" fill="#0E7490"><animate attributeName="cx" values="485;520;520;485;485" keyTimes="0;.35;.5;.85;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="680" cy="278" r="4" fill="#7E22CE"><animate attributeName="cx" values="680;715;715;680;680" keyTimes="0;.35;.5;.85;1" dur="4s" begin="1s" repeatCount="indefinite"/></circle>
+<text x="405" y="285" font-size="17" font-weight="700" fill="#1E40AF">EXPLORE</text>
+<text x="600" y="285" font-size="17" font-weight="700" fill="#047857">ANALYZE</text>
+<text x="795" y="285" font-size="17" font-weight="700" fill="#6D28D9">BUILD</text>
+</g>
+</svg>
