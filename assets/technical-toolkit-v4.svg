@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="364" viewBox="0 0 1200 364" role="img" aria-label="Technical toolkit: Python, SQL, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Excel, Flask, HTML, CSS, Git, Jupyter">
+<title>Technical toolkit</title>
+<rect x="1" y="1" width="1198" height="362" rx="10" fill="white" stroke="#DDE3EA" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="600" y="47" fill="#182B49" font-size="29" font-weight="700">Technical toolkit</text>
+<text x="600" y="77" fill="#64748B" font-size="17">Tools I use to explore data, build models and communicate findings</text>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="38" y="108" width="1124" height="66" rx="8" fill="#EFF6FF"/>
+<rect x="38" y="108" width="5" height="66" rx="2" fill="#1D4ED8"/>
+<text x="57" y="132" font-size="13" font-weight="700" letter-spacing=".8" fill="#1D4ED8">PROGRAMMING &amp; DATA</text>
+<rect x="405" y="121" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="488" y="147" font-size="19" text-anchor="middle" font-weight="600" fill="#1D4ED8">Python</text><rect x="590" y="121" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="673" y="147" font-size="19" text-anchor="middle" font-weight="600" fill="#1D4ED8">SQL</text><rect x="775" y="121" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="858" y="147" font-size="19" text-anchor="middle" font-weight="600" fill="#1D4ED8">Pandas</text><rect x="960" y="121" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="1043" y="147" font-size="19" text-anchor="middle" font-weight="600" fill="#1D4ED8">NumPy</text>
+</g><g font-family="Arial,Helvetica,sans-serif">
+<rect x="38" y="187" width="1124" height="66" rx="8" fill="#ECFDF5"/>
+<rect x="38" y="187" width="5" height="66" rx="2" fill="#0F766E"/>
+<text x="57" y="211" font-size="13" font-weight="700" letter-spacing=".8" fill="#0F766E">MACHINE LEARNING &amp; VISUALIZATION</text>
+<rect x="405" y="200" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="488" y="226" font-size="19" text-anchor="middle" font-weight="600" fill="#0F766E">scikit-learn</text><rect x="590" y="200" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="673" y="226" font-size="19" text-anchor="middle" font-weight="600" fill="#0F766E">Matplotlib</text><rect x="775" y="200" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="858" y="226" font-size="19" text-anchor="middle" font-weight="600" fill="#0F766E">Seaborn</text><rect x="960" y="200" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="1043" y="226" font-size="19" text-anchor="middle" font-weight="600" fill="#0F766E">Excel</text>
+</g><g font-family="Arial,Helvetica,sans-serif">
+<rect x="38" y="266" width="1124" height="66" rx="8" fill="#F5F3FF"/>
+<rect x="38" y="266" width="5" height="66" rx="2" fill="#6D28D9"/>
+<text x="57" y="290" font-size="13" font-weight="700" letter-spacing=".8" fill="#6D28D9">APPLICATIONS &amp; WORKFLOW</text>
+<rect x="405" y="279" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="488" y="305" font-size="19" text-anchor="middle" font-weight="600" fill="#6D28D9">Flask</text><rect x="590" y="279" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="673" y="305" font-size="19" text-anchor="middle" font-weight="600" fill="#6D28D9">HTML / CSS</text><rect x="775" y="279" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="858" y="305" font-size="19" text-anchor="middle" font-weight="600" fill="#6D28D9">Git / GitHub</text><rect x="960" y="279" width="166" height="40" rx="6" fill="#FFFFFF" stroke="#DDE3EA"/><text x="1043" y="305" font-size="19" text-anchor="middle" font-weight="600" fill="#6D28D9">Jupyter</text>
+</g>
+</svg>
