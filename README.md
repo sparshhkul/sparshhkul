@@ -1,6 +1,6 @@
 <div align="center">
 
-![Sparsh Kulshrestha — Data, Python and Applied ML](assets/profile-banner.svg)
+![Sparsh Kulshrestha — Data, Python and Applied ML](assets/profile-banner-white-v3.svg)
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sparsh-kulshrestha-95555124a)
 [![Projects](https://img.shields.io/badge/Explore_my_projects-1E293B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sparshhkul?tab=repositories)
@@ -31,7 +31,7 @@ I am an MCA student with a BCA foundation and a growing focus on applied data an
 <tr>
 <td width="50%">
 
-[![Predictive logistics](https://raw.githubusercontent.com/sparshhkul/Logistics_data_Predictive_Optimization/main/assets/project-banner.svg)](https://github.com/sparshhkul/Logistics_data_Predictive_Optimization)
+[![Predictive logistics](https://raw.githubusercontent.com/sparshhkul/Logistics_data_Predictive_Optimization/main/assets/project-banner-white-v3.svg)](https://github.com/sparshhkul/Logistics_data_Predictive_Optimization)
 
 **Shipping duration prediction**
 
@@ -42,7 +42,7 @@ Compared five approaches on a chronological holdout of 36,104 records. Random Fo
 </td>
 <td width="50%">
 
-[![PhishGuard AI](https://raw.githubusercontent.com/sparshhkul/PhishGuard-AI/main/assets/project-banner.svg)](https://github.com/sparshhkul/PhishGuard-AI)
+[![PhishGuard AI](https://raw.githubusercontent.com/sparshhkul/PhishGuard-AI/main/assets/project-banner-white-v3.svg)](https://github.com/sparshhkul/PhishGuard-AI)
 
 **PhishGuard AI**
 
@@ -55,7 +55,7 @@ Flask-based email classification prototype using TF-IDF and Logistic Regression;
 <tr>
 <td width="50%">
 
-[![Logistics intelligence](https://raw.githubusercontent.com/sparshhkul/Logistics_Analysis/main/assets/project-banner.svg)](https://github.com/sparshhkul/Logistics_Analysis)
+[![Logistics intelligence](https://raw.githubusercontent.com/sparshhkul/Logistics_Analysis/main/assets/project-banner-white-v3.svg)](https://github.com/sparshhkul/Logistics_Analysis)
 
 **Logistics intelligence**
 
@@ -66,7 +66,7 @@ End-to-end analysis of shipment KPIs, operational patterns, regression and clust
 </td>
 <td width="50%">
 
-[![Visual analytics](https://raw.githubusercontent.com/sparshhkul/Logistic_EDA_-_visualization/main/assets/project-banner.svg)](https://github.com/sparshhkul/Logistic_EDA_-_visualization)
+[![Visual analytics](https://raw.githubusercontent.com/sparshhkul/Logistic_EDA_-_visualization/main/assets/project-banner-white-v3.svg)](https://github.com/sparshhkul/Logistic_EDA_-_visualization)
 
 **Logistics visual analytics**
 
