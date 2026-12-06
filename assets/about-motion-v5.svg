@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 355" width="1200" height="355" role="img" aria-label="About Sparsh Kulshrestha"><title>About Sparsh Kulshrestha</title>
+<rect x="1" y="1" width="1198" height="353" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<text x="600" y="54" font-size="15" font-weight="600" letter-spacing="5" fill="#A78BFA">ABOUT ME</text>
+<text x="600" y="111" font-size="49" font-weight="700" fill="#F0F6FC">Hey, I'm <tspan fill="#5EEAD4">Sparsh.</tspan></text>
+<text x="600" y="163" font-size="21" fill="#C9D1D9">MCA student with a BCA foundation, exploring data analytics,</text>
+<text x="600" y="193" font-size="21" fill="#C9D1D9">machine learning and practical, evidence-driven problem-solving.</text>
+<text x="600" y="232" font-size="17" fill="#8B949E">Logistics analytics  ·  Predictive modeling  ·  Cybersecurity AI prototypes</text>
+<rect x="320" y="260" width="560" height="39" rx="19.5" fill="#161B22" stroke="#30363D"/>
+<text x="600" y="285" font-size="16" font-weight="600" fill="#BFDBFE">Open to data analytics, AI/ML and R&amp;D opportunities</text>
+</g>
+<g transform="translate(1070 55)">
+<circle cx="0" cy="0" r="9" fill="#5EEAD4" opacity=".18"><animate attributeName="r" values="9;17;9" dur="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="0" cy="0" r="4" fill="#5EEAD4"/>
+</g>
+<path d="M 490 323 H 710" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
+<rect x="490" y="321" width="45" height="4" rx="2" fill="#5EEAD4"><animate attributeName="x" values="490;665;490" dur="5s" repeatCount="indefinite"/></rect>
+</svg>
